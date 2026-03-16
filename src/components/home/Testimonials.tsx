@@ -66,7 +66,7 @@ export function Testimonials() {
       
       <style>{`
         .testimonial-swiper .swiper-pagination-bullet { background: #fff; opacity: 0.3; }
-        .testimonial-swiper .swiper-pagination-bullet-active { background: #ff3c00; opacity: 1; }
+        .testimonial-swiper .swiper-pagination-bullet-active { background: #efd34e; opacity: 1; }
       `}</style>
     </section>
   );

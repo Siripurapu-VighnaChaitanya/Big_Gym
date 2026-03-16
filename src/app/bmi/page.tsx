@@ -51,8 +51,8 @@ export default function BMICalculatorPage() {
       {
         label: 'BMI Zones',
         data: [15, 18.5, 24.9, 30, 40],
-        borderColor: '#ff3c00',
-        backgroundColor: 'rgba(255, 60, 0, 0.2)',
+        borderColor: '#efd34e',
+        backgroundColor: 'rgba(239, 211, 78, 0.2)',
         fill: true,
         tension: 0.4,
       }
