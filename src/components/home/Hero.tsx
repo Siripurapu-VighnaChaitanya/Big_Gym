@@ -35,7 +35,8 @@ export function Hero() {
       img.src = currentFrame(i);
       img.onload = () => {
         loadedCount++;
-        if (loadedCount === frameCount) setIsLoaded(true);
+        // Trigger loading state after first 10 frames for faster initial display
+        if (loadedCount === 10) setIsLoaded(true);
       };
       loadedImages.push(img);
     }
@@ -91,21 +92,21 @@ export function Hero() {
         }
       });
 
-      // Text animation
+      // Text animation - slightly faster starts
       const tl = gsap.timeline();
       tl.to([heroText1Ref.current, heroText2Ref.current], {
         y: 0,
         opacity: 1,
-        duration: 1,
-        stagger: 0.2,
+        duration: 0.8,
+        stagger: 0.15,
         ease: "power3.out",
-        delay: 0.5,
+        delay: 0.2, // Reduced delay
       }).to(heroCtaRef.current, {
         y: 0,
         opacity: 1,
-        duration: 0.8,
+        duration: 0.6,
         ease: "power3.out",
-      }, "-=0.5");
+      }, "-=0.4");
 
       // Fade out on scroll
       gsap.to(heroContentRef.current, {
